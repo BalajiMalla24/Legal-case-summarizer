@@ -1,0 +1,33 @@
+diff --git a/node_modules/pdf-parse/lib/pdf.js-extract.js b/node_modules/pdf-parse/lib/pdf.js-extract.js
+index 034639b..9bb2999 100644
+--- a/node_modules/pdf-parse/lib/pdf.js-extract.js
++++ b/node_modules/pdf-parse/lib/pdf.js-extract.js
+@@ -3,10 +3,6 @@
+ 
+ const PDFJS = require('./pdf.js');
+ 
+-PDFJS.GlobalWorkerOptions.workerSrc = require.resolve(
+-  'pdfjs-dist/legacy/build/pdf.worker.js'
+-);
+-
+ class PDFExtract {
+   constructor() {}
+ 
+diff --git a/node_modules/pdf-parse/index.js b/node_modules/pdf-parse/index.js
+index 45e3f3a..b32389d 100644
+--- a/node_modules/pdf-parse/index.js
++++ b/node_modules/pdf-parse/index.js
+@@ -10,13 +10,6 @@
+ const yargs = require('yargs');
+ const PDFExtract = require('./lib/pdf.js-extract');
+ 
+-const-fs.readFileSync(path.join(__dirname,'./test/data/05-versions-space.pdf'));
+-const-fs.readFileSync(path.join(__dirname,'./test/data/05-versions-space.pdf'));
+-const-fs.readFileSync(path.join(__dirname,'./test/data/05-versions-space.pdf'));
+-const-fs.readFileSync(path.join(__dirname,'./test/data/05-versions-space.pdf'));
+-const-fs.readFileSync(path.join(__dirname,'./test/data/05-versions-space.pdf'));
+-const-fs.readFileSync(path.join(__dirname,'./test/data/05-versions-space.pdf'));
+-
+ //
+ async function render_page(pageData) {
+     //check documents https://mozilla.github.io/pdf.js/
